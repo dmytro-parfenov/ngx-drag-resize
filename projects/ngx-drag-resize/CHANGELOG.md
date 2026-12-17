@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 5.1.0
+
+- update dependencies
+
 ## 5.0.0
 
 - migrate to Angular v22
